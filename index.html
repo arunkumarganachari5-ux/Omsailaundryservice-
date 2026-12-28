@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Om Sai Laundry Service | Fast, Clean &amp; Reliable Care</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top">Om Sai Laundry Service</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">
+        Menu
+      </button>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#pickup">Pickup &amp; Booking</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Doorstep Pickup &amp; Delivery</p>
+          <h1>Fresh clothes, pressed to perfection—without the chore.</h1>
+          <p class="lead">
+            Om Sai Laundry Service offers everyday wash-and-fold, steam ironing, dry cleaning,
+            and bedding care with honest turnaround times.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#pickup">Schedule Pickup</a>
+            <a class="btn btn-secondary" href="#pricing">View Rates</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h2>Turnaround Promise</h2>
+          <ul>
+            <li><strong>Wash &amp; Fold:</strong> 24–48 hours</li>
+            <li><strong>Steam Ironing:</strong> Same / next day</li>
+            <li><strong>Dry Cleaning:</strong> 48–72 hours</li>
+            <li><strong>Free Pickup:</strong> Orders above ₹299</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2>Our Services</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Wash &amp; Fold</h3>
+            <p>Sorted by fabric and color, washed with gentle detergents, dried, and neatly folded.</p>
+          </article>
+          <article class="card">
+            <h3>Steam Ironing</h3>
+            <p>Crisp, wrinkle-free finishing for office shirts, trousers, sarees, and kurtas.</p>
+          </article>
+          <article class="card">
+            <h3>Dry Cleaning</h3>
+            <p>Specialized care for suits, jackets, silk garments, ethnic wear, and delicate fabrics.</p>
+          </article>
+          <article class="card">
+            <h3>Home &amp; Bedding</h3>
+            <p>Deep cleaning for blankets, curtains, bedsheets, sofa covers, and towels.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section section-alt">
+      <div class="container">
+        <h2>Sample Pricing</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Service</th>
+                <th>Unit</th>
+                <th>Starting Rate</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Wash &amp; Fold</td>
+                <td>Per kg</td>
+                <td>₹79</td>
+              </tr>
+              <tr>
+                <td>Wash &amp; Steam Iron</td>
+                <td>Per kg</td>
+                <td>₹119</td>
+              </tr>
+              <tr>
+                <td>Steam Iron Only</td>
+                <td>Per piece</td>
+                <td>₹15</td>
+              </tr>
+              <tr>
+                <td>Blanket / Quilt</td>
+                <td>Per piece</td>
+                <td>₹199</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="pickup" class="section">
+      <div class="container booking-grid">
+        <div>
+          <h2>Schedule a Pickup</h2>
+          <p>
+            Fill out your details to generate a quick booking summary you can copy or send on
+            WhatsApp/call.
+          </p>
+        </div>
+        <form id="booking-form" class="booking-form">
+          <label>
+            Your Name
+            <input type="text" name="name" required placeholder="e.g. Ramesh Kulkarni" />
+          </label>
+          <label>
+            Phone Number
+            <input type="tel" name="phone" required placeholder="10-digit mobile number" />
+          </label>
+          <label>
+            Service Type
+            <select name="service">
+              <option value="Wash & Fold">Wash &amp; Fold</option>
+              <option value="Wash & Steam Iron">Wash &amp; Steam Iron</option>
+              <option value="Steam Iron Only">Steam Iron Only</option>
+              <option value="Dry Cleaning">Dry Cleaning</option>
+            </select>
+          </label>
+          <label>
+            Pickup Address / Notes
+            <textarea name="notes" rows="3" placeholder="Street, landmark, preferred time slot"></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Create Booking Request</button>
+          <p id="booking-status" class="status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <strong>Om Sai Laundry Service</strong>
+        <p>Open daily: 7:30 AM – 9:00 PM</p>
+      </div>
+      <p class="muted">&copy; <span id="year"></span> Om Sai Laundry Service. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
